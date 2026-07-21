@@ -1,7 +1,7 @@
 from setuptools import find_packages, setup
 
 package_name = 'image_subscriber_demo'
-
+# this tells ROS 2 how to install our python node as an executable
 setup(
     name=package_name,
     version='0.0.0',
@@ -23,7 +23,7 @@ setup(
             'pytest',
         ],
     },
-    entry_points={
+    entry_points={ #important part: maps executable name (image_subscribe) to a python function (image_subscriber_demo.image_subscriber_node:main)
         'console_scripts': [
             'image_subscriber = image_subscriber_demo.image_subscriber_node:main',
         ],

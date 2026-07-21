@@ -6,7 +6,7 @@
   <description>TODO: Package description</description>
   <maintainer email="lrogers@todo.todo">lrogers</maintainer>
   <license>TODO: License declaration</license>
-
+  <!--adds in dependencies so that colcon build knows what to include-->
   <depend>rclpy</depend>
   <depend>sensor_msgs</depend>
   <depend>cv_bridge</depend>
